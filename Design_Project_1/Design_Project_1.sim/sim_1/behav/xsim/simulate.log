@@ -1,0 +1,68 @@
+Time resolution is 1 ps
+Test 1 PASS reset outputs correct
+Test 1 PASS reset outputs correct
+Test 1 PASS reset outputs correct
+Test 1 PASS reset outputs correct
+Test 1 PASS reset outputs correct
+Test 1 PASS reset correct
+Test 2 PASS busy asserted
+Test 2 PASS load asserted
+Test 2 PASS assert_cs asserted
+Test 2 PASS clock divider enabled
+Test 2 PASS: load and assert_cs are one-cycle pulses
+TEST 3 Pulse 1 PASS sclk went low
+Pulse 1 PASS sclk went high
+Pulse 1 PASS latch_rx remains low
+TEST 3 Pulse 2 PASS sclk went low
+Pulse 2 PASS sclk went high
+Pulse 2 PASS latch_rx remains low
+TEST 3 Pulse 3 PASS sclk went low
+Pulse 3 PASS sclk went high
+Pulse 3 PASS latch_rx remains low
+TEST 3 Pulse 4 PASS sclk went low
+Pulse 4 PASS sclk went high
+Pulse 4 PASS latch_rx remains low
+TEST 3 Pulse 5 PASS sclk went low
+Pulse 5 PASS sclk went high
+Pulse 5 PASS latch_rx remains low
+TEST 3 Pulse 6 PASS sclk went low
+Pulse 6 PASS sclk went high
+Pulse 6 PASS latch_rx remains low
+TEST 3 Pulse 7 PASS sclk went low
+Pulse 7 PASS sclk went high
+Pulse 7 PASS latch_rx remains low
+TEST 3 Pulse 8 PASS sclk went low
+Pulse 8 PASS sclk went high
+Pulse 8 PASS latch_rx remains low
+TEST 3 Pulse 9 PASS sclk went low
+Pulse 9 PASS sclk went high
+Pulse 9 PASS latch_rx remains low
+TEST 3 Pulse 10 PASS sclk went low
+Pulse 10 PASS sclk went high
+Pulse 10 PASS latch_rx remains low
+TEST 3 Pulse 11 PASS sclk went low
+Pulse 11 PASS sclk went high
+Pulse 11 PASS latch_rx remains low
+TEST 3 Pulse 12 PASS sclk went low
+Pulse 12 PASS sclk went high
+Pulse 12 PASS latch_rx remains low
+TEST 3 Pulse 13 PASS sclk went low
+Pulse 13 PASS sclk went high
+Pulse 13 PASS latch_rx remains low
+TEST 3 Pulse 14 PASS sclk went low
+Pulse 14 PASS sclk went high
+Pulse 14 PASS latch_rx remains low
+TEST 3 Pulse 15 PASS sclk went low
+Pulse 15 PASS sclk went high
+Pulse 15 PASS latch_rx remains low
+TEST 3 Pulse 16 PASS sclk went low
+Pulse 16 PASS sclk went high
+Pulse 16 pass latch_rx asserted
+Test 3 PASS: done asserted
+Test 3 PASS: deassert_cs asserted
+Test 3 PASS: sclk is high in DONE
+Test 3 PASS: latch_rx was a one-cycle pulse
+Test 3 PASS: busy deasserted after DONE
+Test 3 PASS: done is one-cycle pulse
+Test 4 PASS transfer started normally.
+Test 4 PASS start request ignored while busy.

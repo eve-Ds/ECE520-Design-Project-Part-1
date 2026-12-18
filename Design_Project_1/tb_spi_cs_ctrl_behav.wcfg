@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_spi_fsm_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_spi_fsm" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="1,000.001 ns"></ZoomEndTime>
+      <Cursor1Time time="0.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="216"></NameColumnWidth>
+      <ValueColumnWidth column_width="194"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="15" />
+   <wvobject fp_name="/tb_spi_fsm/sys_rst_n" type="logic">
+      <obj_property name="ElementShortName">sys_rst_n</obj_property>
+      <obj_property name="ObjectShortName">sys_rst_n</obj_property>
+      <obj_property name="CustomSignalColor">#00FF00</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi_fsm/sys_clk" type="logic">
+      <obj_property name="ElementShortName">sys_clk</obj_property>
+      <obj_property name="ObjectShortName">sys_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi_fsm/start" type="logic">
+      <obj_property name="ElementShortName">start</obj_property>
+      <obj_property name="ObjectShortName">start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi_fsm/spi_en" type="logic">
+      <obj_property name="ElementShortName">spi_en</obj_property>
+      <obj_property name="ObjectShortName">spi_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi_fsm/sclk" type="logic">
+      <obj_property name="ElementShortName">sclk</obj_property>
+      <obj_property name="ObjectShortName">sclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi_fsm/rise_en" type="logic">
+      <obj_property name="ElementShortName">rise_en</obj_property>
+      <obj_property name="ObjectShortName">rise_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi_fsm/load" type="logic">
+      <obj_property name="ElementShortName">load</obj_property>
+      <obj_property name="ObjectShortName">load</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi_fsm/latch_rx" type="logic">
+      <obj_property name="ElementShortName">latch_rx</obj_property>
+      <obj_property name="ObjectShortName">latch_rx</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi_fsm/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi_fsm/fall_en" type="logic">
+      <obj_property name="ElementShortName">fall_en</obj_property>
+      <obj_property name="ObjectShortName">fall_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi_fsm/done" type="logic">
+      <obj_property name="ElementShortName">done</obj_property>
+      <obj_property name="ObjectShortName">done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi_fsm/deassert_cs" type="logic">
+      <obj_property name="ElementShortName">deassert_cs</obj_property>
+      <obj_property name="ObjectShortName">deassert_cs</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi_fsm/clk_div_en" type="logic">
+      <obj_property name="ElementShortName">clk_div_en</obj_property>
+      <obj_property name="ObjectShortName">clk_div_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi_fsm/busy" type="logic">
+      <obj_property name="ElementShortName">busy</obj_property>
+      <obj_property name="ObjectShortName">busy</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_spi_fsm/assert_cs" type="logic">
+      <obj_property name="ElementShortName">assert_cs</obj_property>
+      <obj_property name="ObjectShortName">assert_cs</obj_property>
+   </wvobject>
+</wave_config>
